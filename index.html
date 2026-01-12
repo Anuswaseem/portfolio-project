@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00bcd4;
+        }
+
+        header {
+            background-color: #00bcd4;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .card-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 260px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #00bcd4;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #0097a7;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Work</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <!-- PUT YOUR IMAGE FILE NAME HERE -->
+    <img src="./img.png" alt="Profile Photo">
+    <h1>Beginner Web Developer</h1>
+    <p>Reliable | Detail-Oriented | Fast Learner</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center;">
+        I am a student with strong attention to detail. I provide support in
+        surveys, writing, copy-paste tasks, data entry, and basic front-end
+        development using HTML, CSS, and JavaScript.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="card-container">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript (Basic)</div>
+        <div class="card">Data Handling</div>
+    </div>
+</section>
+
+<section id="services">
+    <h2>My Work</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Surveys</h3>
+            <p>Online surveys, form filling, data collection.</p>
+        </div>
+
+        <div class="card">
+            <h3>Writing</h3>
+            <p>Simple content writing, rewriting, proofreading.</p>
+        </div>
+
+        <div class="card">
+            <h3>Copy Paste</h3>
+            <p>Accurate copy-paste tasks with formatting.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Entry</h3>
+            <p>Excel, Google Sheets, data organization.</p>
+        </div>
+
+        <div class="card">
+            <h3>Front-End</h3>
+            <p>Basic websites using HTML, CSS, JavaScript.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p style="text-align:center;">Email: anaswaseem564@gmail.com</p>
+    <div style="text-align:center;">
+        <button onclick="showMessage()">Get in Touch</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Thank you for contacting me!");
+    }
+</script>
+
+</body>
+</html>
